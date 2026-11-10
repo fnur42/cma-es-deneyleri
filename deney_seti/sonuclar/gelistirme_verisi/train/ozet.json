@@ -1,0 +1,38 @@
+{
+  "bolum": "train",
+  "kosu_sayisi": 100,
+  "durum_sayisi": 2000,
+  "kisa_dal_sayisi": 18000,
+  "tasiyici_degerlendirme": 400000,
+  "dal_degerlendirme": 720000,
+  "girdi_boyutu": [
+    2000,
+    8
+  ],
+  "etiket_boyutu": [
+    2000,
+    2
+  ],
+  "ornekler": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "islevler": [
+    1,
+    2,
+    8,
+    15
+  ],
+  "etiket_yarar_sayisi": [
+    662,
+    260
+  ],
+  "etiket_zarar_sayisi": [
+    302,
+    703
+  ],
+  "toplam_degerlendirme": 1120000
+}

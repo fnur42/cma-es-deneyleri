@@ -1,0 +1,29 @@
+{
+  "ilk_kosu_tekrari_ayni": true,
+  "kontrol_tekrarinda_ek_degerlendirme": 4000,
+  "baslangic_ve_gelistirme_raporlanan_degerlendirme": 1616000,
+  "bolumler": {
+    "train": {
+      "kosu": 100,
+      "durum": 2000,
+      "dal": 18000,
+      "degerlendirme": 1120000
+    },
+    "early_stop": {
+      "kosu": 20,
+      "durum": 400,
+      "dal": 3600,
+      "degerlendirme": 224000
+    },
+    "gate_calibration": {
+      "kosu": 20,
+      "durum": 400,
+      "dal": 3600,
+      "degerlendirme": 224000
+    }
+  },
+  "ham_dallardan_etiketler_dogrulandi": true,
+  "saklanan_ag_agirliklarindan_beta_tablosu_dogrulandi": true,
+  "kilitli_test_ornekleri_kullanilmadi": true,
+  "sonuc": "DUR"
+}

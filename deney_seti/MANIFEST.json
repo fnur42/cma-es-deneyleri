@@ -1,0 +1,374 @@
+{
+  "01_standart_cma_es.py": {
+    "boyut": 4496,
+    "sha256": "b41da01544465a2ee959d63bb337b55341da5e8a1eaedbebba33ab9d6e174c8e"
+  },
+  "02_veri_uret.py": {
+    "boyut": 10306,
+    "sha256": "0593fc2e68bc91af223fc3e154fc0d226bebd6aa19a8c939e1d8d036f4eae8bd"
+  },
+  "03_egit_ve_ayarla.py": {
+    "boyut": 11005,
+    "sha256": "c8806564dd147916dc1e12bdc7ab20c5aa342127fe59b4b205b001475335e365"
+  },
+  "README.md": {
+    "boyut": 4923,
+    "sha256": "136dbb77d830fac92de7d6ad891f3e67bee4252bc25775d4f088d9b24652cb74"
+  },
+  "cma_temel.py": {
+    "boyut": 5138,
+    "sha256": "997ea7eef4b5f6fd4e1dfff36d188259ddc99a1c4bd8c7446274d9ba35cc602d"
+  },
+  "deney_notu.md": {
+    "boyut": 3730,
+    "sha256": "fb4731435d5286d3bdd2fcaec3d476aa271c0c60b53d1286aed9cd4c699f7bf5"
+  },
+  "protokol_2026-10-30.json": {
+    "boyut": 4528,
+    "sha256": "b3253196c95bb3e8617c880d38cfb1804154807b5845c813d764803d08c650fa"
+  },
+  "requirements.txt": {
+    "boyut": 115,
+    "sha256": "75c88423a059e28aacf29a25985a0b45d64d2b90537c024f03334a33604275a7"
+  },
+  "sonuclar/baslangic/coco/f15_s11/exdata/csa/bbobexp_f15.info": {
+    "boyut": 206,
+    "sha256": "1dbea5274cb804dd9d7e219b7bafa2a7dd68e6fd51f0e631f17dd318087e3d91"
+  },
+  "sonuclar/baslangic/coco/f15_s11/exdata/csa/data_f15/bbobexp_f15_DIM5.dat": {
+    "boyut": 3322,
+    "sha256": "06b4c1aaf416d8e15e0b893a023dd9abff82d91826bd5cf78549f02da5e7b246"
+  },
+  "sonuclar/baslangic/coco/f15_s11/exdata/csa/data_f15/bbobexp_f15_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s11/exdata/csa/data_f15/bbobexp_f15_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s11/exdata/csa/data_f15/bbobexp_f15_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "388da06dfd5068496c7bdc296555773e47193134f1559c3ea4a51d52d1c42f50"
+  },
+  "sonuclar/baslangic/coco/f15_s12/exdata/csa/bbobexp_f15.info": {
+    "boyut": 206,
+    "sha256": "957ccf30ae730a66da761cc60f34c5241bcd184e53c156de4afa4a1123903462"
+  },
+  "sonuclar/baslangic/coco/f15_s12/exdata/csa/data_f15/bbobexp_f15_DIM5.dat": {
+    "boyut": 2623,
+    "sha256": "2dbdb6e7fe1b89184399ba7f9b907a1859bdb61091c6c9e041d5f88cd93d75bf"
+  },
+  "sonuclar/baslangic/coco/f15_s12/exdata/csa/data_f15/bbobexp_f15_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s12/exdata/csa/data_f15/bbobexp_f15_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s12/exdata/csa/data_f15/bbobexp_f15_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "ef43a8a98beb7e8eeaeb8a864059b092cf48de4c7ced2b6506098e989b27822b"
+  },
+  "sonuclar/baslangic/coco/f15_s13/exdata/csa/bbobexp_f15.info": {
+    "boyut": 206,
+    "sha256": "00447aafb474ec1c17c23cf1f0ef37ef11c3c2dd04cba8df7b4c1aabd1ef2b40"
+  },
+  "sonuclar/baslangic/coco/f15_s13/exdata/csa/data_f15/bbobexp_f15_DIM5.dat": {
+    "boyut": 2160,
+    "sha256": "75aca23607724fc945a4f27cffed1bbd6d5e68b346775a9c4c7489772c6646e2"
+  },
+  "sonuclar/baslangic/coco/f15_s13/exdata/csa/data_f15/bbobexp_f15_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s13/exdata/csa/data_f15/bbobexp_f15_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "24bbd445695774cec8175ec60e89fd933ebe282ad029f42e5cdd46516bd54457"
+  },
+  "sonuclar/baslangic/coco/f15_s13/exdata/csa/data_f15/bbobexp_f15_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "4ccc13255852ce48cf4eefebfc505d3d50754022b644d0a55af52393699f459a"
+  },
+  "sonuclar/baslangic/coco/f1_s11/exdata/csa/bbobexp_f1.info": {
+    "boyut": 203,
+    "sha256": "274ae59c6ab929710f080deada2beb8c8da7b0e28ce7c1206c730ed829ef4af7"
+  },
+  "sonuclar/baslangic/coco/f1_s11/exdata/csa/data_f1/bbobexp_f1_DIM5.dat": {
+    "boyut": 4736,
+    "sha256": "f37cfffe60a352c8e46101e831e4321317ef2f62015a7345c6e391832f9bf5e2"
+  },
+  "sonuclar/baslangic/coco/f1_s11/exdata/csa/data_f1/bbobexp_f1_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s11/exdata/csa/data_f1/bbobexp_f1_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s11/exdata/csa/data_f1/bbobexp_f1_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "270fdccb71f20c954f66c31347d2ccecb02159c6e1bbedfdc63504b3f46cc782"
+  },
+  "sonuclar/baslangic/coco/f1_s12/exdata/csa/bbobexp_f1.info": {
+    "boyut": 203,
+    "sha256": "274ae59c6ab929710f080deada2beb8c8da7b0e28ce7c1206c730ed829ef4af7"
+  },
+  "sonuclar/baslangic/coco/f1_s12/exdata/csa/data_f1/bbobexp_f1_DIM5.dat": {
+    "boyut": 6018,
+    "sha256": "10e64539bcab9b589c04333a0921356839b82eb9136dd474ba971242d025c166"
+  },
+  "sonuclar/baslangic/coco/f1_s12/exdata/csa/data_f1/bbobexp_f1_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s12/exdata/csa/data_f1/bbobexp_f1_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s12/exdata/csa/data_f1/bbobexp_f1_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "fa41c89f40476b5e4a0c53060751e59dccf14816ae50b1f61d6f4c6b7a21032d"
+  },
+  "sonuclar/baslangic/coco/f1_s13/exdata/csa/bbobexp_f1.info": {
+    "boyut": 203,
+    "sha256": "274ae59c6ab929710f080deada2beb8c8da7b0e28ce7c1206c730ed829ef4af7"
+  },
+  "sonuclar/baslangic/coco/f1_s13/exdata/csa/data_f1/bbobexp_f1_DIM5.dat": {
+    "boyut": 6602,
+    "sha256": "ab711bbc0e94ee81b5ca6c19acb9a3d719b68701ddd093861cdff8b6f1e5a232"
+  },
+  "sonuclar/baslangic/coco/f1_s13/exdata/csa/data_f1/bbobexp_f1_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s13/exdata/csa/data_f1/bbobexp_f1_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "2afd34fa2120006df8f8e07bf8f65dba15450c3630a70bc63158bc38c5eb62f8"
+  },
+  "sonuclar/baslangic/coco/f1_s13/exdata/csa/data_f1/bbobexp_f1_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "11bbbdcfa83671c1f398b6fb0448b12c262116cd431d0e2a7a0223b4bdba2f6d"
+  },
+  "sonuclar/baslangic/coco/f2_s11/exdata/csa/bbobexp_f2.info": {
+    "boyut": 203,
+    "sha256": "00f3c402cae140b2f91027ed66b85082f250f5468789b34fff7481c18ae838be"
+  },
+  "sonuclar/baslangic/coco/f2_s11/exdata/csa/data_f2/bbobexp_f2_DIM5.dat": {
+    "boyut": 8749,
+    "sha256": "85339df580df68e92a077fd22f6b7791f4b202977b1e88540a5ad95865f49e06"
+  },
+  "sonuclar/baslangic/coco/f2_s11/exdata/csa/data_f2/bbobexp_f2_DIM5.mdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s11/exdata/csa/data_f2/bbobexp_f2_DIM5.rdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s11/exdata/csa/data_f2/bbobexp_f2_DIM5.tdat": {
+    "boyut": 7763,
+    "sha256": "6b156d692d012e8cfb61ef614879e106f9d93dae4c523673a1631fd3fb60783e"
+  },
+  "sonuclar/baslangic/coco/f2_s12/exdata/csa/bbobexp_f2.info": {
+    "boyut": 203,
+    "sha256": "00f3c402cae140b2f91027ed66b85082f250f5468789b34fff7481c18ae838be"
+  },
+  "sonuclar/baslangic/coco/f2_s12/exdata/csa/data_f2/bbobexp_f2_DIM5.dat": {
+    "boyut": 13566,
+    "sha256": "c2eb3dc1056df18b5321c8ca792a7332365bc9018d69f769c5ab59a97f930590"
+  },
+  "sonuclar/baslangic/coco/f2_s12/exdata/csa/data_f2/bbobexp_f2_DIM5.mdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s12/exdata/csa/data_f2/bbobexp_f2_DIM5.rdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s12/exdata/csa/data_f2/bbobexp_f2_DIM5.tdat": {
+    "boyut": 7763,
+    "sha256": "96d6a0b304dafe4ac6ec031aafd1cbd58a5944783ca258fcc4c3b807852d16f5"
+  },
+  "sonuclar/baslangic/coco/f2_s13/exdata/csa/bbobexp_f2.info": {
+    "boyut": 203,
+    "sha256": "00f3c402cae140b2f91027ed66b85082f250f5468789b34fff7481c18ae838be"
+  },
+  "sonuclar/baslangic/coco/f2_s13/exdata/csa/data_f2/bbobexp_f2_DIM5.dat": {
+    "boyut": 8296,
+    "sha256": "1fbcfe9b451f299420848bdd698b63e3954a72124d6d980fffd7bad9bf8a6822"
+  },
+  "sonuclar/baslangic/coco/f2_s13/exdata/csa/data_f2/bbobexp_f2_DIM5.mdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s13/exdata/csa/data_f2/bbobexp_f2_DIM5.rdat": {
+    "boyut": 179,
+    "sha256": "ea2e34969a1f9fc779cba169f4efdf400ae0f6ed7b076cd610422d41a2087546"
+  },
+  "sonuclar/baslangic/coco/f2_s13/exdata/csa/data_f2/bbobexp_f2_DIM5.tdat": {
+    "boyut": 7763,
+    "sha256": "6049c7f9d51c016b979ba5d3779b47e62516b1f065c9ab57e6918892aee03d6e"
+  },
+  "sonuclar/baslangic/coco/f8_s11/exdata/csa/bbobexp_f8.info": {
+    "boyut": 203,
+    "sha256": "2d4573579ec6039bdc4db8fac77da31a062086bd952930da9ab163b65090b36f"
+  },
+  "sonuclar/baslangic/coco/f8_s11/exdata/csa/data_f8/bbobexp_f8_DIM5.dat": {
+    "boyut": 10022,
+    "sha256": "dced93bdb318c5c41094459922bee0510275a968aba6b16665081ca3643b6770"
+  },
+  "sonuclar/baslangic/coco/f8_s11/exdata/csa/data_f8/bbobexp_f8_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s11/exdata/csa/data_f8/bbobexp_f8_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s11/exdata/csa/data_f8/bbobexp_f8_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "346440ed4024107791c2572f93c78d00982d611ce32ffa1acd9ced16eceb1e4a"
+  },
+  "sonuclar/baslangic/coco/f8_s12/exdata/csa/bbobexp_f8.info": {
+    "boyut": 203,
+    "sha256": "bbe8baf7258d70ce11b83b00391a6c0b68c2df5a7c205833f2822c8c786aaf7b"
+  },
+  "sonuclar/baslangic/coco/f8_s12/exdata/csa/data_f8/bbobexp_f8_DIM5.dat": {
+    "boyut": 2157,
+    "sha256": "69f5fee6741b41725a100aa00d2f5bbe38d8f52b86063e27eb635d645f000567"
+  },
+  "sonuclar/baslangic/coco/f8_s12/exdata/csa/data_f8/bbobexp_f8_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s12/exdata/csa/data_f8/bbobexp_f8_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s12/exdata/csa/data_f8/bbobexp_f8_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "b7c9733f1a56f28862852df7060411d5d589d3f55864e279c8773466c9ae49ac"
+  },
+  "sonuclar/baslangic/coco/f8_s13/exdata/csa/bbobexp_f8.info": {
+    "boyut": 203,
+    "sha256": "6b7989019e61f55245543906abadd676ac2453af914b8ebecab9410cd305119b"
+  },
+  "sonuclar/baslangic/coco/f8_s13/exdata/csa/data_f8/bbobexp_f8_DIM5.dat": {
+    "boyut": 11113,
+    "sha256": "90bce96f7d110294fb3c579210dcc115823410d18472f6ed0cfab9ae233cf25d"
+  },
+  "sonuclar/baslangic/coco/f8_s13/exdata/csa/data_f8/bbobexp_f8_DIM5.mdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s13/exdata/csa/data_f8/bbobexp_f8_DIM5.rdat": {
+    "boyut": 178,
+    "sha256": "ff8ce35415da8e700040ee0560ba227e0f1f8aff397ff141c9864bed283ce29a"
+  },
+  "sonuclar/baslangic/coco/f8_s13/exdata/csa/data_f8/bbobexp_f8_DIM5.tdat": {
+    "boyut": 7762,
+    "sha256": "0d8142c8d345591e260b57a492a4b81e350a1948a86069dbbc9692ce3bf3fd2f"
+  },
+  "sonuclar/baslangic/kosu_ozeti.csv": {
+    "boyut": 1287,
+    "sha256": "0f72b6ffcfc26e2a95c04098939b0702b709fcb7993299aa490096f90db85116"
+  },
+  "sonuclar/baslangic/nesil_kayitlari.csv": {
+    "boyut": 408132,
+    "sha256": "97e2ba396280ba5b5ffddb8d890b98ee14f837df94d9aac707cda3ff7b5c338c"
+  },
+  "sonuclar/baslangic/sonuc.json": {
+    "boyut": 4709,
+    "sha256": "e1ab7c74614c34cba70bafd896b009f95c93d07a13b799805a6bdcbd082f1a46"
+  },
+  "sonuclar/baslangic/standart_cma_es_yakinsama.png": {
+    "boyut": 214881,
+    "sha256": "879eba0fdd66e0be865cb37a32faf22d782fcbfb6badd4082abbfe2492b74d81"
+  },
+  "sonuclar/gelistirme_verisi/early_stop/durumlar_ve_etiketler.csv": {
+    "boyut": 68976,
+    "sha256": "8742b1ba54f6168c4c24736d1c0679fbf7a6b3f717bf96ea8c2f17a7330110f0"
+  },
+  "sonuclar/gelistirme_verisi/early_stop/eslenmis_kisa_denemeler.csv": {
+    "boyut": 152563,
+    "sha256": "15389d72dc59e71273654805033dca30082f92ba15e5689b4c3f36bbf5312c51"
+  },
+  "sonuclar/gelistirme_verisi/early_stop/ozet.json": {
+    "boyut": 451,
+    "sha256": "063125434164c0abed555826d32a15e3b2b548a0b7db9b49cfc97228b7940c0e"
+  },
+  "sonuclar/gelistirme_verisi/early_stop/veri.npz": {
+    "boyut": 24228,
+    "sha256": "1b1c09df43b43f3753347a0382a8145fdd87f783c6b833e7b8eac0978f25e456"
+  },
+  "sonuclar/gelistirme_verisi/gate_calibration/durumlar_ve_etiketler.csv": {
+    "boyut": 69786,
+    "sha256": "9bbdd9d09da4ed1bf446511d67d8967325edd275184eba686d2ec2df642228ce"
+  },
+  "sonuclar/gelistirme_verisi/gate_calibration/eslenmis_kisa_denemeler.csv": {
+    "boyut": 152703,
+    "sha256": "51afaa70f9eb785a48fe319a456f555eb004f2f256150c1db716ac89afba2eaa"
+  },
+  "sonuclar/gelistirme_verisi/gate_calibration/ozet.json": {
+    "boyut": 457,
+    "sha256": "8d03dd519e66bd2470c53aec30a8aeda6e388ec14f996be0d6b9b7e0e9cdaf4a"
+  },
+  "sonuclar/gelistirme_verisi/gate_calibration/veri.npz": {
+    "boyut": 25193,
+    "sha256": "2ca4e61139bf5476588799659ca48cc67c0fcdeec42bf9406e87b68312e7a100"
+  },
+  "sonuclar/gelistirme_verisi/train/durumlar_ve_etiketler.csv": {
+    "boyut": 349626,
+    "sha256": "c5ba73a23c7bef052c6ba0b5eee4b061510a2436baf4d797bd98c03b08246301"
+  },
+  "sonuclar/gelistirme_verisi/train/eslenmis_kisa_denemeler.csv": {
+    "boyut": 782836,
+    "sha256": "f47fef1aa211be0a307805efe5143657aeb59e20c2df51ed115edac7baecc3b0"
+  },
+  "sonuclar/gelistirme_verisi/train/ozet.json": {
+    "boyut": 483,
+    "sha256": "c42b4981b089c34492ce08244c8064836f18faf2e3d0bae0c5300f1bed0a234c"
+  },
+  "sonuclar/gelistirme_verisi/train/veri.npz": {
+    "boyut": 117273,
+    "sha256": "c8e626e92fdbcbad479fa0537cb7abf6246e20b6f30fed8c2af6f4def722304f"
+  },
+  "sonuclar/gelistirme_verisi/veri_ozeti.json": {
+    "boyut": 1966,
+    "sha256": "c068690f95070e3fdefe322c32e616589eaa8b25c5dc29d359bcf11b68847be4"
+  },
+  "sonuclar/kontrol_ozeti.json": {
+    "boyut": 686,
+    "sha256": "7810d434d5ee710ccaef95f7c496f9061259ad87865de6daddb07b89f3e5131b"
+  },
+  "sonuclar/model/ag_ozetleri.csv": {
+    "boyut": 539,
+    "sha256": "481d87a811c95033dbc2d335e3db81204510f24beec5e7a7e9b852b30e6128bf"
+  },
+  "sonuclar/model/agirliklar.npz": {
+    "boyut": 99262,
+    "sha256": "a16f53b27fd516d9c0cc97e0d4de9aff9d30f9c1f3e24535412594b174642844"
+  },
+  "sonuclar/model/beta_dogrulama.png": {
+    "boyut": 161395,
+    "sha256": "3605b841bff894d97787d34081c4cf18d302512e19ce72780bb0f7080ae7aff7"
+  },
+  "sonuclar/model/beta_karsilastirma.csv": {
+    "boyut": 1716,
+    "sha256": "1551388a0d8c1c9c72460c3d99164a7a5acc6170cd2b547559bbf2a075fb50ee"
+  },
+  "sonuclar/model/egitim_izleme.csv": {
+    "boyut": 2502,
+    "sha256": "a8dd3a88f647b8888ab741e2eb0dc49f70ab65579d08b488303f4eab3ec7fed2"
+  },
+  "sonuclar/model/model_ve_dogrulama_ozeti.json": {
+    "boyut": 3769,
+    "sha256": "cdaecc439f42c3e8d6e5b9bbc07ed97869456b5e14f2608caf2bb45c6366b12f"
+  },
+  "uygulama_kararlari.md": {
+    "boyut": 2632,
+    "sha256": "de681738733d4247f816fb02044a6d1f9f59443f36ba9cf99110626a94dcdcbc"
+  }
+}

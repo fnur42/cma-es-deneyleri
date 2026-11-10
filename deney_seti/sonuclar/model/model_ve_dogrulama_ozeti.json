@@ -1,0 +1,139 @@
+{
+  "egitim_tamamlandi": true,
+  "ag_sayisi": 9,
+  "ag_basina_parametre": 1410,
+  "topluluk_basina_parametre": 4230,
+  "aglar": [
+    {
+      "topluluk": 1,
+      "ag_tohumu": 101,
+      "en_iyi_donem": 15,
+      "son_donem": 35,
+      "ornek_6_ortalama_kare_hata": 0.012967256611026207,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 65
+    },
+    {
+      "topluluk": 1,
+      "ag_tohumu": 102,
+      "en_iyi_donem": 30,
+      "son_donem": 50,
+      "ornek_6_ortalama_kare_hata": 0.011152345245645328,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 62
+    },
+    {
+      "topluluk": 1,
+      "ag_tohumu": 103,
+      "en_iyi_donem": 15,
+      "son_donem": 35,
+      "ornek_6_ortalama_kare_hata": 0.010755435893335106,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 72
+    },
+    {
+      "topluluk": 2,
+      "ag_tohumu": 201,
+      "en_iyi_donem": 10,
+      "son_donem": 30,
+      "ornek_6_ortalama_kare_hata": 0.01063678004625196,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 61
+    },
+    {
+      "topluluk": 2,
+      "ag_tohumu": 202,
+      "en_iyi_donem": 15,
+      "son_donem": 35,
+      "ornek_6_ortalama_kare_hata": 0.013833597888040138,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 64
+    },
+    {
+      "topluluk": 2,
+      "ag_tohumu": 203,
+      "en_iyi_donem": 15,
+      "son_donem": 35,
+      "ornek_6_ortalama_kare_hata": 0.012659433225121579,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 56
+    },
+    {
+      "topluluk": 3,
+      "ag_tohumu": 301,
+      "en_iyi_donem": 30,
+      "son_donem": 50,
+      "ornek_6_ortalama_kare_hata": 0.011595457300632817,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 61
+    },
+    {
+      "topluluk": 3,
+      "ag_tohumu": 302,
+      "en_iyi_donem": 15,
+      "son_donem": 35,
+      "ornek_6_ortalama_kare_hata": 0.011400575231952694,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 61
+    },
+    {
+      "topluluk": 3,
+      "ag_tohumu": 303,
+      "en_iyi_donem": 10,
+      "son_donem": 30,
+      "ornek_6_ortalama_kare_hata": 0.013039500421084167,
+      "parametre_sayisi": 1410,
+      "yeniden_orneklenen_kosu": 100,
+      "farkli_kosu": 61
+    }
+  ],
+  "dogrulama_kararlari": [
+    {
+      "topluluk": 1,
+      "aday_sayisi": 308,
+      "korumasiz_net_yarar": 2.520825200379703,
+      "beta": null,
+      "rastgele_kabul_olasiligi": null,
+      "dogrulama_gecti": false,
+      "gerekce": "Pozitif beta adaylarından hiçbiri yararı ve kabul oranını birlikte korumadı."
+    },
+    {
+      "topluluk": 2,
+      "aday_sayisi": 265,
+      "korumasiz_net_yarar": 6.5441818208463385,
+      "beta": null,
+      "rastgele_kabul_olasiligi": null,
+      "dogrulama_gecti": false,
+      "gerekce": "Pozitif beta adaylarından hiçbiri yararı ve kabul oranını birlikte korumadı."
+    },
+    {
+      "topluluk": 3,
+      "aday_sayisi": 352,
+      "korumasiz_net_yarar": 4.490828949299361,
+      "beta": null,
+      "rastgele_kabul_olasiligi": null,
+      "dogrulama_gecti": false,
+      "gerekce": "Pozitif beta adaylarından hiçbiri yararı ve kabul oranını birlikte korumadı."
+    }
+  ],
+  "test_izni": false,
+  "kilitli_test_acildi": false,
+  "uygulama_kararlari_sha256": "de681738733d4247f816fb02044a6d1f9f59443f36ba9cf99110626a94dcdcbc",
+  "sure_saniye": 7.628454901000055,
+  "ek_amac_degerlendirme": 0,
+  "surumler": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "cma": "4.5.0",
+    "coco_experiment": "2.8.3"
+  }
+}

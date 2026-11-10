@@ -1,0 +1,34 @@
+{
+  "bolum": "early_stop",
+  "kosu_sayisi": 20,
+  "durum_sayisi": 400,
+  "kisa_dal_sayisi": 3600,
+  "tasiyici_degerlendirme": 80000,
+  "dal_degerlendirme": 144000,
+  "girdi_boyutu": [
+    400,
+    8
+  ],
+  "etiket_boyutu": [
+    400,
+    2
+  ],
+  "ornekler": [
+    6
+  ],
+  "islevler": [
+    1,
+    2,
+    8,
+    15
+  ],
+  "etiket_yarar_sayisi": [
+    123,
+    56
+  ],
+  "etiket_zarar_sayisi": [
+    62,
+    126
+  ],
+  "toplam_degerlendirme": 224000
+}

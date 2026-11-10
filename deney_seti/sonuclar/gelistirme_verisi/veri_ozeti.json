@@ -1,0 +1,114 @@
+{
+  "bolumler": [
+    {
+      "bolum": "train",
+      "kosu_sayisi": 100,
+      "durum_sayisi": 2000,
+      "kisa_dal_sayisi": 18000,
+      "tasiyici_degerlendirme": 400000,
+      "dal_degerlendirme": 720000,
+      "girdi_boyutu": [
+        2000,
+        8
+      ],
+      "etiket_boyutu": [
+        2000,
+        2
+      ],
+      "ornekler": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "islevler": [
+        1,
+        2,
+        8,
+        15
+      ],
+      "etiket_yarar_sayisi": [
+        662,
+        260
+      ],
+      "etiket_zarar_sayisi": [
+        302,
+        703
+      ],
+      "toplam_degerlendirme": 1120000
+    },
+    {
+      "bolum": "early_stop",
+      "kosu_sayisi": 20,
+      "durum_sayisi": 400,
+      "kisa_dal_sayisi": 3600,
+      "tasiyici_degerlendirme": 80000,
+      "dal_degerlendirme": 144000,
+      "girdi_boyutu": [
+        400,
+        8
+      ],
+      "etiket_boyutu": [
+        400,
+        2
+      ],
+      "ornekler": [
+        6
+      ],
+      "islevler": [
+        1,
+        2,
+        8,
+        15
+      ],
+      "etiket_yarar_sayisi": [
+        123,
+        56
+      ],
+      "etiket_zarar_sayisi": [
+        62,
+        126
+      ],
+      "toplam_degerlendirme": 224000
+    },
+    {
+      "bolum": "gate_calibration",
+      "kosu_sayisi": 20,
+      "durum_sayisi": 400,
+      "kisa_dal_sayisi": 3600,
+      "tasiyici_degerlendirme": 80000,
+      "dal_degerlendirme": 144000,
+      "girdi_boyutu": [
+        400,
+        8
+      ],
+      "etiket_boyutu": [
+        400,
+        2
+      ],
+      "ornekler": [
+        7
+      ],
+      "islevler": [
+        1,
+        2,
+        8,
+        15
+      ],
+      "etiket_yarar_sayisi": [
+        131,
+        69
+      ],
+      "etiket_zarar_sayisi": [
+        63,
+        131
+      ],
+      "toplam_degerlendirme": 224000
+    }
+  ],
+  "toplam_durum": 2800,
+  "toplam_degerlendirme": 1568000,
+  "sure_saniye": 100.183095116,
+  "kilitli_test_acildi": false
+}
