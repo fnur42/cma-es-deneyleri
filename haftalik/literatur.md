@@ -1,7 +1,5 @@
 # CMA-ES ve seçici öğrenilmiş müdahale: literatür
 
-İlk kaynak incelemesi Ekim raporunda yapıldı; bu tablo 18 Kasım'da genişletildi. Bu odaklı inceleme, kapsamlı yenilik veya yayın garantisi değildir.
-
 | Kaynak | Ne yaptı? | Projeyle ilişkisi |
 |---|---|---|
 | [Hansen (2016), CMA-ES Tutorial](https://arxiv.org/abs/1604.00772) | CMA-ES ve adım büyüklüğü uyarlamasını açıklar. | Standart CSA karşılaştırmasının temeli. |
