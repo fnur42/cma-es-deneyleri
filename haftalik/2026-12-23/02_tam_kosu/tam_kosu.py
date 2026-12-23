@@ -29,7 +29,7 @@ def predict(features, network, ensemble):
     return values.mean(axis=0), values.std(axis=0, ddof=1)
 
 
-def run(fid, instance, seed, policy, ensemble, network, directory):
+def run(fid, instance, seed, policy, ensemble, network, directory, interval):
     state = new_state(seed)
     rng = np.random.RandomState([742, instance, fid, seed, ensemble])
     eligible = accepted = opportunities = 0
@@ -41,7 +41,7 @@ def run(fid, instance, seed, policy, ensemble, network, directory):
         observer = cocoex.Observer("bbob", "result_folder: run algorithm_name: pilot")
         problem.observe_with(observer)
         for t in range(GENERATIONS):
-            if generator.should_act(t) and policy != "CSA":
+            if (t >= 5 and (t - 5) % interval == 0 and policy != "CSA"):
                 opportunities += 1
                 mean, uncertainty = predict(generator.features(state), network, ensemble)
                 index = int(mean.argmax())
@@ -66,26 +66,26 @@ def run(fid, instance, seed, policy, ensemble, network, directory):
 
 
 def paired_runs(task):
-    fid, instance, seed, weights = task
+    fid, instance, seed, weights, interval = task
     with np.load(weights, allow_pickle=False) as archive:
         network = dict(archive)
     rows = []
     with TemporaryDirectory() as temporary:
         directory = Path(temporary)
-        baseline = run(fid, instance, seed, "CSA", 0, network, directory / "CSA")
+        baseline = run(fid, instance, seed, "CSA", 0, network, directory / "CSA", interval)
         for ensemble in range(3):
             csa = baseline.copy()
             csa[3] = ensemble + 1
             for row in [csa] + [run(fid, instance, seed, policy, ensemble, network,
-                                    directory / f"{policy}_{ensemble}")
+                                    directory / f"{policy}_{ensemble}", interval)
                                for policy in POLICIES[1:]]:
                 difference = row[-1] - csa[-1]
                 rows.append(row + [difference, difference > math.log10(2)])
     return rows
 
 
-def main(weights, output):
-    tasks = [(fid, instance, seed, weights) for instance in (11, 12)
+def main(weights, output, interval=5):
+    tasks = [(fid, instance, seed, weights, interval) for instance in (11, 12)
              for fid in (1, 2, 8, 15) for seed in range(21, 26)]
     with ProcessPoolExecutor(max_workers=4) as pool:
         rows = [row for group in pool.map(paired_runs, tasks) for row in group]

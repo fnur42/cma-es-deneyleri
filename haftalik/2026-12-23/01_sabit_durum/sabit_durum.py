@@ -23,8 +23,10 @@ generator = importlib.import_module("02_veri_uret")
 FROZEN_BETAS = (0.34218743929228185, 0.13399061323257092, 0.0058181650994100186)
 
 
-def main(weights, output):
-    cases = [generator.Case(fid, 12, seed, seed >= 24)
+def main(weights, output, instance=12):
+    if instance not in (12, 13):
+        raise ValueError("Bu geliştirme aracı yalnızca 12 ve 13 numaralı örnekleri açar.")
+    cases = [generator.Case(fid, instance, seed, seed >= 24)
              for fid in (1, 2, 8, 15) for seed in range(21, 26)]
     with ProcessPoolExecutor(max_workers=4) as pool:
         runs = list(pool.map(generator.case_data, cases))
@@ -83,7 +85,7 @@ def main(weights, output):
             writer = csv.writer(stream)
             writer.writerow(header.split())
             writer.writerows(values)
-    np.savez_compressed(output / "ornek12.npz", X=x, Y=y, groups=groups,
+    np.savez_compressed(output / f"ornek{instance}.npz", X=x, Y=y, groups=groups,
                         case_ids=np.array([[c.fid,c.instance,c.seed] for c in cases]))
     print("Amaç değerlendirmesi:", cost)
     for row in rows:
