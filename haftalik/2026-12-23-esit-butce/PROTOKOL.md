@@ -1,0 +1,11 @@
+# Eşit müdahale bütçesinde belirsizlik bilgisinin katkısı
+
+Analiz kuralları sonuçlar hesaplanmadan önce bu dosyada sabitlendi. Deney, aynı saklanmış CMA-ES durumlarında öneri sıralamasını karşılaştırır. Her politikanın kararları kendi CMA-ES arama yoluna uygulanmadığından tam koşu performansı ölçülmez.
+
+- 5 boyut, f1/f2/f8/f15, BBOB örnek 14–18, tohum 31–35. Koşu başına aynı 20 nokta. Önceki düzene benzer şekilde ilk üç tohumda CSA, son iki tohumda keşif taşıyıcısı kullanılır. Örnek 8–10 kapalı kalır.
+- 100 taşıyıcı koşu, 2.000 durum. Durum başına üç çarpan, üç eşlenmiş rastgele akış ve beş nesil. Toplam 400.000 taşıyıcı + 720.000 dal değerlendirmesi.
+- Önceden eğitilmiş üç ağ grubu ve örnek 7'de sabitlenen pozitif beta değerleri kullanılır. Her durumda iki çarpandan tahmini ortalama yararı büyük olan önerilir. Pozitif ve eşitlik içermeyen öneriler adaydır. Her koşu ve ağ grubunda üç yöntem de adayların yarısının aşağı yuvarlanmış sayısı kadar seçim yapar.
+- Yarar sıralaması ortalama tahmini yarara, belirsizlikli sıralama ortalama eksi beta çarpı ağlar arası örnek standart sapmasına göre yapılır. Eşitlikte önce gelen nesil kullanılır. Kota dolana kadar sıralama kullanılır. Sabit eşikle öneri reddeden önceki kuraldan bu yüzden ayrılır. Rastgele seçim, aynı adaylardan yerine koymadan eşit olasılıklı seçimin tam beklentisidir.
+- Birincil ölçüt, seçilmiş müdahale başına zarar oranıdır. Zarar, beş nesil için gerçekleşen normalize yararın −0,001'den küçük olmasıdır. Ana karşılaştırma belirsizlikli eksi yalnız yarardır. İkinci karşılaştırma belirsizlikli eksi rastgeledir. Seçim başına ortalama gerçekleşen yarar ikincil ölçüttür.
+- Toplam zarar ve yarar toplam seçim sayısına bölünür. Güven aralıkları, BBOB örneklerini ve örnek içindeki tohumları eşlenmiş olarak tekrar örnekleyen 10.000 bootstrap çekimiyle elde edilir. İşlevler sabit tutulur. Aynı örnek ve tohuma ait işlevler ve ağ grupları birlikte taşınır. İki zarar karşılaştırmasına ayrı ayrı %97,5 yüzdelik aralık verilir. Yalnızca beş yeni BBOB örneği kullanıldığı için aralıklar ihtiyatla yorumlanır.
+- Belirsizliğin katkısı ancak ana zarar farkının üst sınırı sıfırın altında kalırsa desteklenmiş sayılır. Daha az zarar karşılığında gerçekleşen yararın nasıl değiştiği ayrıca raporlanır.
