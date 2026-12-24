@@ -1,4 +1,4 @@
-# Deney notu · 10 Kasım 2026
+# Deney notu
 
 **Durum:** Başlangıç koşuları, veri üretimi, ağ eğitimi ve doğrulama tamamlandı. Kilitli test açılmadı.
 
@@ -15,7 +15,7 @@ Hepsi 5 boyutlu BBOB örnek 1'de, tohumlar 11, 12 ve 13 ile çalıştı. Her ko�
 
 Sıfırlar, kaydedilen amaç değeri ile bilinen optimum arasındaki farkın bu sayısal hassasiyette sıfır olduğunu gösterir. Üç tohum ve tek örnekle yapılan bu koşular başlangıç kontrolüdür. Dört işlev için ayrı ayrı kaydedilen 12 koşunun maliyeti toplam 48.000 değerlendirmedir.
 
-## Yarar etiketini bir gerçek satırdan oku
+## Yarar etiketi örneği
 
 Eğitim verisinde f1, örnek 1, tohum 11, nesil 30'daki durum:
 
@@ -50,7 +50,7 @@ Beta 0, korumasız kontrolü gösterir. Pozitif beta ile tahminin belirsizliği 
 
 Örneğin birinci toplulukta beta 0,5 ile zarar sayısı 55'ten 35'e düştü, fakat daha az öneri kabul edildi. Aynı sayıda rastgele kabulün beklenen zarar sayısı yaklaşık 34,05'ti. Dolayısıyla 55'ten 35'e düşüş tek başına seçimin yararlı olduğunu göstermez. Ayrıca net yararın korunan kısmı %90'ın altında kaldı.
 
-Dokuz ağın eğitildiği ve doğrulamanın tamamlandığı kontrol edildi. Doğrulama şartı sağlanmadığı için test verileri üretilmedi ve kapalı döngü karşılaştırması çalıştırılmadı. Hipotez, kilitli testte henüz sınanmış değildir. Bu aşamadaki sonuç, denenen seçim kuralının doğrulamada belirlenen yarar şartını karşılayamamasıdır.
+Dokuz ağı eğittik. İlk doğrulamada yarar şartı karşılanmadığı için kilitli teste geçmedik.
 
 İncelenecek kayıt: sonuclar/model/beta_karsilastirma.csv. İlk dört satır birinci topluluğa, sonraki dört satırlar sırasıyla ikinci ve üçüncü topluluğa aittir.
 

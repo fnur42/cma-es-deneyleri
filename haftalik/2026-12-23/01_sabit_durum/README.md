@@ -1,6 +1,6 @@
-# 1. hafta — Sabit eşiklerin BBOB örnek 12'de kontrolü
+# Sabit eşik kontrolü (BBOB sürüm 12)
 
-Örnek 7'de belirlenmiş üç beta ve daha önce eğitilmiş ağ ağırlıkları kullanıldı. Örnek 11'deki kontrol, 5 boyutlu örnek 12 için tekrarlandı. Dört işlev (f1, f2, f8, f15), 21–25 tohumları ve koşu başına 20 durum kullanıldı. 400 durumun ölçümü 80.000 taşıyıcı ve 144.000 kısa dal değerlendirmesi gerektirdi.
+BBOB sürüm 11’deki kontrolü, aynı ağ ağırlıkları ve betalarla sürüm 12’de tekrarladık. Dört işlevi (f1, f2, f8, f15), 21–25 tohumlarıyla beş boyutta çalıştırdık. Her koşudan 20 durum aldık. 400 durumun ölçümü 80.000 taşıyıcı ve 144.000 kısa dal değerlendirmesi gerektirdi.
 
 | Ağ grubu | Kabul / aday | Korunan net yarar | Korumasız zarar | Seçici zarar | Eş sayıda rastgele kabulde beklenen zarar | Ölçütleri sağladı |
 |---|---:|---:|---:|---:|---:|---|

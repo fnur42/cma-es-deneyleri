@@ -1,10 +1,10 @@
 # CMA-ES deney seti
 
-Konu: CMA-ES'in adım büyüklüğü için öğrenilen önerilerin seçici kullanımı. Bu klasör, 10 Kasım 2026'da çalıştırılan başlangıç deneylerini, veriyi ve doğrulama sonuçlarını içerir. Önce tek koşuyu kendi bilgisayarında tekrar ederek başla.
+Bu klasörde ilk CMA-ES koşuları, eğitim verisi ve doğrulama sonuçları var.
 
 ## Windows'ta ilk koşu
 
-ZIP'i çıkar. İçindeki CMA_ES_deney_seti klasöründe PowerShell aç. Python 3.12 ile:
+PowerShell'i `deney_seti` klasöründe aç. Python 3.12 ile şu komutları kullan:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -31,7 +31,7 @@ Bizim başlangıç kontrolünde bu koşu 4.000 değerlendirme kullandı. İlk ne
 
 Ağ, “Bu durumda sigma'yı küçültmek veya büyütmek, CSA'yı olduğu gibi sürdürmeye göre ne kadar yarar sağlar?” sorusuna iki sayı ile yanıt verir. Çarpan 1 referanstır; onun yararı sıfır olarak tanımlıdır. Ağın tahmini belirsiz olduğunda seçim kuralı müdahaleyi kabul etmeyebilir.
 
-## Bütün yapılan aşamaları yeniden çalıştır
+## Veriyi üretme ve ağı eğitme
 
 İlk koşunun çıktısını gördükten sonra:
 
@@ -49,13 +49,13 @@ Ağ, “Bu durumda sigma'yı küçültmek veya büyütmek, CSA'yı olduğu gibi 
 
 - deney_notu.md: yapılan işler, gerçek sayılar ve bir etiket örneği.
 - uygulama_kararlari.md: eğitimden önce sabitlenen uygulama kararları ve testin durma kuralı.
-- protokol_2026-10-30.json: önceki raporun özgün planı; dosyanın içindeki durum bilgisi 30 Ekim'e aittir.
+- İlk protokol dosyası deneyin başlangıç ayarlarını ve durdurma kuralını içerir.
 - sonuclar/baslangic: başlangıç kontrolünün 12 koşusu.
 - sonuclar/gelistirme_verisi: eğitim ve iki doğrulama bölümünün ham kayıtları.
 - sonuclar/model: eğitim izleme, ağırlıklar, beta tablosu ve doğrulama grafiği.
 - MANIFEST.json: paket içindeki dosyaların kontrol özetleri.
 
-Buradaki çalıştırmalar Python 3.12.14 ile bu çalışma ortamında yapıldı. Kendi bilgisayarında yürüttüğün tekrar için ayrı bir klasör kullan. Deney notuna neyi çalıştırdığını, hangi çıktıyı gördüğünü ve grafikten ne anladığını kendi cümlelerinle ekle.
+Deneyleri Python 3.12.14 ile çalıştırdık. Tekrar çalıştırırken yeni bir çıktı klasörü seç.
 
 Kullanılan araçlar: [COCO](https://coco-platform.org/), [pycma](https://cma-es.github.io/apidocs-pycma/cma.evolution_strategy.CMAEvolutionStrategy.html), [scikit-learn MLPRegressor 1.8](https://scikit-learn.org/1.8/modules/generated/sklearn.neural_network.MLPRegressor.html).
 

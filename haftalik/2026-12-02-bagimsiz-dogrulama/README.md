@@ -1,8 +1,8 @@
-# Daha önce kullanılmamış BBOB örneğinde doğrulama
+# Sabit eşik kontrolü (BBOB sürüm 11)
 
 Örnek 7'deki keşif taramasında, her ağ topluluğu için üç koşulu sağlayan noktalar içinden en çok öneriyi kabul eden beta sabitlendi. Bu eşikler ve mevcut ağ ağırlıkları örnek 11 sonuçları görülmeden belirlendi. Örnek 11'de eşikler yeniden ayarlanmadı. Kilitli 8–10 örnekleri kullanılmadı.
 
-Dört işlev (f1, f2, f8, f15) ve beş tohum (21–25) kullanıldı. Her koşudan 20 durum alındı. Toplam 400 durum için eşlenmiş kısa denemeler üretildi. Her tam çalıştırma 224.000 amaç değerlendirmesi (80.000 taşıyıcı + 144.000 kısa dal) kullandı. Ağ yeniden eğitilmedi.
+Dört işlevi (f1, f2, f8, f15), beş tohumla (21–25) çalıştırdık. Her koşudan 20 durum aldık ve toplam 400 durum için kısa denemeler yaptık. Her tam çalıştırma 224.000 amaç değerlendirmesi (80.000 taşıyıcı + 144.000 kısa dal) kullandı. Ağ yeniden eğitilmedi.
 
 | Topluluk | Öneri / kabul | Net yarar koruma | Korumasız zarar | Seçici zarar | Rastgele beklenen zarar | Geçti |
 |---|---:|---:|---:|---:|---:|---|

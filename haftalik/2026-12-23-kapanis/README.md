@@ -1,6 +1,7 @@
 # CMA-ES’te Öğrenilmiş Adım Büyüklüğü Kontrolünün Seçici Kullanımı
 
-**Derin Öğrenme dersi · Fatma Nur Uzun · 23 Aralık 2026**
+Derin Öğrenme dersi  
+Fatma Nur Uzun
 
 ## Araştırma sorusu ve karar
 
@@ -18,7 +19,7 @@ Dört BBOB işlevi (f1 Sphere, f2 ayrılabilir Ellipsoid, f8 özgün Rosenbrock,
 
 ## 2. Müdahale sıklığı
 
-Aynı 40 işlev–örnek–tohum birleşimi, her beş nesilde karar veren önceki pilotla karşılaştırmak üzere 25 nesillik aralıkla yeniden çalıştırıldı. Her iki düzende ilk karar beşinci nesilden sonra verildi. Öğrenilmiş yöntemler beş nesillik düzende koşu başına 99, 25 nesillik düzende 20 karar fırsatına sahipti.
+Önceki pilotla karşılaştırmak için aynı 40 işlev, sürüm ve tohum birleşimini 25 nesillik aralıkla tekrar çalıştırdık. İlk karar her iki düzende de beşinci nesilden sonra geldi. Öğrenilmiş yöntemler beş nesillik düzende koşu başına 99, 25 nesillik düzende 20 karar fırsatına sahipti.
 
 | Örnek | Karar aralığı | Korumasız zarar | Seçici zarar | Rastgele zarar |
 |---|---:|---:|---:|---:|
@@ -45,7 +46,7 @@ Birinci grup, korumasız net yararın yalnızca %66,23’ünü korudu. İkinci g
 
 Bu ders projesi, kısa vadede yararlı görünen sigma önerilerini seçmenin optimizasyon sonunda daha az kayıp sağlayacağını garanti eden bir yöntem ortaya koymamıştır. Olumlu pilot işaretler örnekler ve karşılaştırmalar arasında değişmiştir. Çalışmanın katkısı, aynı ağdan gelen önerileri müdahale sıklığı ve rastgele kabul ile birlikte sınayarak bu farkı görünür kılmasıdır. Bulgular dört işlev, beş boyut ve kullanılan arama bütçesiyle sınırlıdır. Ağlar arası tahmin dağılımı bir belirsizlik göstergesidir. Kalibre edilmiş bir güven aralığı olarak yorumlanamaz.
 
-Kapanışta 400 seyrek tam koşu ve örnek 13 kontrolü için sırasıyla 1.600.000 ve 224.000 amaç değerlendirmesi yapılmıştır. Kontrol amaçlı yazılım tekrarları bu araştırma maliyetine dahil edilmemiştir. Önceki pilotla birlikte iki geliştirme paketinin araştırma maliyeti 3.648.000 değerlendirmedir.
+400 seyrek tam koşu 1.600.000, sürüm 13 kontrolü 224.000 değerlendirme kullandı. Yazılımı kontrol etmek için yaptığımız tekrarları bu toplama katmadık. Önceki pilotla birlikte iki geliştirme paketinin araştırma maliyeti 3.648.000 değerlendirmedir.
 
 ## Yeniden çalıştırma
 

@@ -1,6 +1,6 @@
 # Düşük IQR’li durumlara duyarlılık
 
-Bu ek analiz sonuçlar görüldükten sonra yapılmıştır. İlk değerlendirmede amaç değerlerinin çeyrekler arası açıklığı (IQR) düşük olan durumlar çıkarılır ve kotalar yeniden hesaplanır. İkinci değerlendirmede küçük ham amaç değeri farkları etiket hesaplanmadan önce sıfırlanır. Düşük IQR, adayların amaç değerlerinin birbirine yakın olduğunu gösterir.
+İlk sonuçlara baktıktan sonra iki ek kontrol yaptık. Önce amaç değerlerinin çeyrekler arası açıklığı (IQR) düşük olan durumları çıkarıp kotaları yeniden hesapladık. Ardından küçük amaç değeri farklarını yarar etiketini hesaplamadan önce sıfır saydık. Düşük IQR, adayların amaç değerlerinin birbirine yakın olduğunu gösterir.
 
 Depo kökünden, Python 3.12 ile çalıştırma:
 

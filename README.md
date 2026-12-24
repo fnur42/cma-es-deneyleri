@@ -1,8 +1,8 @@
 # CMA-ES deneyleri
 
-CMA-ES'in adım büyüklüğüne ilişkin seçici kontrol çalışması.
+Bu projede, CMA-ES'in adım büyüklüğünü değiştiren sinir ağı önerilerini karşılaştırıyorum. Odak noktası, hangi öneriyi uygulayacağımıza karar verirken ağların tahmin farkının işe yarayıp yaramadığı.
 
-**İlk dosya:** 01_ilk_cma_es_kosusu.py. Tek bir Sphere probleminde standart CMA-ES'i çalıştırır. Üç temel işlem aday üretmek, adayları puanlamak ve puanları algoritmaya geri vermektir.
+İlk deneme için `01_ilk_cma_es_kosusu.py` dosyasını kullan. Standart CMA-ES'i Sphere probleminde çalıştırır.
 
 Python 3.12 ile Windows PowerShell'de:
 
@@ -12,8 +12,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe .\01_ilk_cma_es_kosusu.py
 ```
 
-**Tam çalışma:** Çalıştırma sırası [deney yönergesinde](deney_seti/README.md), sayılar ve örnek etiket hesabı [deney notunda](deney_seti/deney_notu.md) yer alır. Kod, protokol, ham kayıtlar, grafikler ve eğitilmiş ağırlıklar birlikte saklanır.
+[Deney yönergesinde](deney_seti/README.md) veri üretme ve ağı eğitme komutları var. [Deney notunda](deney_seti/deney_notu.md) ise sonuç tabloları ve bir yarar etiketi hesabı var.
 
-**Kayıtlı durum:** Standart başlangıç koşuları, ağ eğitimi ve doğrulama tamamlandı. Pozitif beta değerlerinde en yüksek yarar oranı %88,92 oldu; %90 koşulu sağlanmadığı için test açılmadı.
+İlk beta taramasında korunan net yarar en fazla %88,92 oldu. Başta koyduğumuz %90 koşulu karşılanmadığı için ayrılmış son testi açmadık.
 
-**Duyarlılık analizi:** [Çalıştırma yönergesi ve doğrulanmış çıktılar](haftalik/2026-12-24-duyarlilik/README.md).
+[Proje adımları](haftalik/README.md) · [Duyarlılık analizi ve çıktıları](haftalik/2026-12-24-duyarlilik/README.md)
