@@ -16,3 +16,4 @@ py -3.12 -m venv .venv
 
 **Kayıtlı durum:** Standart başlangıç koşuları, ağ eğitimi ve doğrulama tamamlandı. Pozitif beta değerlerinde en yüksek yarar oranı %88,92 oldu; %90 koşulu sağlanmadığı için test açılmadı.
 
+**Duyarlılık analizi:** [Çalıştırma yönergesi ve doğrulanmış çıktılar](haftalik/2026-12-24-duyarlilik/README.md).
